@@ -9,6 +9,7 @@ WebService 添加流程
         `ODSelectSystemCodeDetail,`
         `...`
     `}`
+
 2.MasterPage\mpHeader.master.cs 讀取WebConfig
    `if (System.Web.Configuration.WebConfigurationManager.AppSettings["MainWebServiceURL"].ToString() != "")`
         `{`
