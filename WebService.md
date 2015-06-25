@@ -16,7 +16,8 @@ WebService 添加流程
             `HiddenField hfdBaseWebServiceURL = (HiddenField)this.FindControl("hfdBaseWebServiceURL");`
             `hfdBaseWebServiceURL.Value = System.Web.Configuration.WebConfigurationManager.AppSettings["MainWebServiceURL"].ToString();`
         `}`
-      其中 hfdBaseWebServiceURL就是要抓webConfig的 webservice 位置
+      
+        其中 hfdBaseWebServiceURL就是要抓webConfig的 webservice 位置
       網址:http://localhost:52427/WebService/WebServiceBroker.asmx/BaseFunctionReturnDataTable
 
 3.js\js-mpHeader.js 傳10個參數值給 webservice 回傳資料
